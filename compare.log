@@ -1,0 +1,12 @@
+2 1 histogram agrees, min-group sizes 0
+3 1 histogram agrees, min-group sizes 1
+4 1 histogram agrees, min-group sizes 2
+5 2 histogram agrees, min-group sizes 1
+6 5 histogram agrees, min-group sizes 1 2 4
+7 12 histogram agrees, min-group sizes 5
+8 39 histogram agrees, min-group sizes 2 3 4
+9 136 histogram agrees, min-group sizes 1 2 2 2 3 3 3 4 4 5 7
+10 529 histogram agrees, min-group sizes 8
+11 2171 histogram agrees, min-group sizes 9
+12 9368 histogram agrees, min-group sizes 4 7 8
+total 12265

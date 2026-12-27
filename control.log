@@ -1,0 +1,10 @@
+P3, M=101, full and (min score,{reply mask:score}) (4, (3, {5: 3, 4: 5, 1: 5})) singleton only (6, (5, {4: 5, 1: 5}))
+star5 path-square5 10 9 domain? False
+2 3 3
+3 6 6
+4 7 7
+5 10 9
+6 11 12
+7 12 13
+8 15 15
+9 16 18

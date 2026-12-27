@@ -1,0 +1,7 @@
+u 4 pairs 17 first passing branch {'both': 1, 'gap': 7, 'star': 6, 'edge': 3} exceptions [(1, 2), (1, 4), (2, 2), (2, 4), (2, 5), (4, 4), (4, 5)]
+u 5 pairs 34 first passing branch {'both': 2, 'star': 15, 'gap': 4, 'edge': 13} exceptions [(1, 5), (2, 2), (2, 5), (5, 5)]
+u 6 pairs 55 first passing branch {'both': 5, 'star': 30, 'edge': 20} exceptions []
+u 7 pairs 78 first passing branch {'both': 7, 'star': 54, 'edge': 17} exceptions []
+u 8 pairs 105 first passing branch {'both': 8, 'star': 87, 'edge': 10} exceptions []
+u 9 pairs 136 first passing branch {'both': 6, 'star': 123, 'edge': 7} exceptions []
+threshold controls OK

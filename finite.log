@@ -1,0 +1,5 @@
+OK 1521 representatives {'all one-step extensions': 4635, 'marks': 3533, 'legal replies': 26117, 'multiple replies': 11586, 'closed at nine': 1218, 'book10': 1, 'seven': 2, 'twin': 1}
+correctly refused missing edge missing old edge
+correctly refused wrong permutation not a permutation
+correctly refused excessive credit target not achieved
+correctly refused wrong response invalid response edge

@@ -1,0 +1,8 @@
+order 10,11: only the book realizes minimum excess 7
+order 12 minimum, largest ear group 7 special (a,b,x,y) False
+order 12 minimum, largest ear group 4 special (a,b,x,y) (0, 1, 2, 3)
+order 12 minimum, largest ear group 8 special (a,b,x,y) False
+eight-vertex remainder 3 2 2 15
+eight-vertex remainder 3 3 1 15
+eight-vertex remainder 2 3 2 15
+negative control for changing one support: (2,4,1) = 14
