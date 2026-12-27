@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the paper and identify the version of the accompanying proof."
+title: "Minimum slow-coloring cost of 2-trees at nontriangular offsets"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Zuo
+    given-names: Bowen
+    affiliation: East China University of Science and Technology
+  - family-names: Luo
+    given-names: Xiaojuan
+    affiliation: East China University of Science and Technology

@@ -1,0 +1,346 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.08in,letterpaper]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Minimum slow-coloring cost of 2-trees at nontriangular offsets},
+pdfauthor={Bowen Zuo and Xiaojuan Luo}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\B}{\mathcal B}
+\newcommand{\ind}{\overline K}
+\newcommand{\set}[1]{\{#1\}}
+\setlength{\emergencystretch}{1.5em}
+\title{Minimum slow-coloring cost of 2-trees\\at nontriangular offsets}
+\author{Bowen Zuo \and Xiaojuan Luo\thanks{Corresponding author. Both authors are at East China University of Science and Technology. Email addresses:
+\texttt{blackwhitez246@gmail.com} (B. Zuo) and \texttt{luoxj@ecust.edu.cn} (X. Luo).}}
+\date{December 27, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A book on $r+2$ vertices has a base edge and $r$ independent vertices adjacent to both ends.
+We show that it minimizes the sum-color cost among all 2-trees of this order
+whenever $r$ is not triangular. The minimum is $r+3+2\tau(r)$, where
+$\tau(r)$ is the largest nonnegative integer $j$ with $j(j+1)/2\le r$.
+This answers the second part of Ireland's Question 7.2.
+We prove a lower bound at all orders by peeling groups of degree-two vertices
+and marking the ends of a single edge together with selected common neighbors.
+Finite certificates through order 13 supply the initial bounds and two
+structural alternatives needed at order 18.
+\end{abstract}
+
+\section{The extremal problem}
+In the slow-coloring game on a finite simple graph, Lister marks a nonempty
+set of uncolored vertices and scores its size. Painter colors a nonempty
+independent subset of the marked vertices. The marks lapse after the round.
+Lister maximizes the total score and Painter minimizes it. The value under
+optimal play is the \emph{sum-color cost} $s(G)$ \cite{MPW}.
+
+A \emph{2-tree} starts with an edge. At each step a new vertex is joined
+to precisely the two ends of an existing edge among the earlier vertices.
+Using the same edge throughout gives the \emph{book}
+$\B_r=K_2\vee\ind_r$, with $r$ added vertices. Write
+\[
+ t_j=j(j+1)/2,\qquad \tau(r)=\max\{j\in\mathbb Z_{\ge0}:t_j\le r\}.
+\]
+The star-like graph in the conjecture of Mahoney, Puleo and West
+\cite[Conjecture 1.11]{MPW} is the book when $k=2$.
+Ireland \cite[Theorem 1.4]{I} gives a 2-tree of cost $t_{j+2}-1$ on
+$t_j+2$ vertices for every $j\ge2$, while the book costs $t_{j+2}$.
+The first such pair has costs 9 and 10 on five vertices.
+We resolve the remaining orders in the second part of \cite[Question 7.2]{I}.
+
+\begin{theorem}\label{main}
+For every $n\ge2$ and every 2-tree $G$ on $n$ vertices, put $r=n-2$.
+If $r\ne t_j$ for every integer $j\ge0$, then
+\[
+ s(G)\ge r+3+2\tau(r)=s(\B_r).
+\]
+\end{theorem}
+We do not classify ties. The book value is known
+\cite[Theorem 1.10]{MPW}. The issue is a lower bound uniform over the
+construction history of $G$.
+
+\section{Paying for a lower bound}
+For a set $U$ of uncolored vertices let $s(U)$ refer to the graph induced
+on $U$, and put $e(U)=s(U)-|U|$. We use the same notation for graphs.
+Then $e(\varnothing)=0$ and for $U\ne\varnothing$
+\begin{equation}\label{game}
+ e(U)=\max_{\varnothing\ne M\subseteq U}\ \min_{\substack{
+ \varnothing\ne I\subseteq M\\I\ \mathrm{independent}}}
+ \bigl(|M|-|I|+e(U\setminus I)\bigr).
+\end{equation}
+Every step decreases $|U|$, and $e(U)\ge0$.
+For pairwise disjoint subsets of $U$ the sum of their excesses is a lower
+bound on $e(U)$, since Lister can play out one subset at a time, marking
+only in that subset. This includes monotonicity under taking induced
+supergraphs. See also \cite[Observations 1.3 and 1.4]{MPW}. Adding edges on a fixed vertex set can only restrict
+Painter, as follows by induction in \eqref{game}.
+
+For completeness the excess of $K_c\vee\ind_r$ is
+$F(c,r)=\binom c2+c\tau(r)$. Induct on $c+r$, starting with $c=0$.
+For $c>0$ let $j=\tau(r)$. Mark the clique and $j$ other vertices.
+Coloring one clique vertex pays $c-1+j=F(c,r)-F(c-1,r)$.
+Coloring $i$ other vertices, $1\le i\le j$, pays at least $c$ and
+leaves $r-i\ge t_{j-1}$. Conversely, given any marking, color all marks
+if the clique was missed. If it was hit and at most $j$ vertices outside
+it were marked, color one marked clique vertex. Otherwise color all $q>j$
+outside marks. This costs at most $c$ in excess and $r-q<t_j$ since
+$r<t_{j+1}$. These choices give the matching upper bound. In particular
+a star with $r$ leaves has excess $\tau(r)$.
+
+\begin{lemma}\label{connected}
+Every connected graph on $m\ge1$ vertices has excess at least $\tau(m-1)$.
+\end{lemma}
+\begin{proof}
+The result also follows from \cite[Observation 1.4 and Theorem 1.9]{MPW}. For a direct proof, use a spanning tree. Induct on $m$, starting at one vertex.
+Let $j=\tau(m-1)$. When $m-1>t_j$, discarding one leaf suffices.
+Otherwise root the tree and choose a deepest vertex $v$ with children.
+Its $d$ children are leaves. For $d<j$, the vertex $v$ cannot be the
+root. Split off this star to gain at least one. The remaining tree has
+$t_j-d\ge t_{j-1}+1$ vertices, enough for $j-1$ more.
+For $d\ge j$, mark $v$ and $j$ children. Coloring $v$ pays $j$.
+Coloring only children pays at least one and leaves a tree of order at
+least $t_{j-1}+1$.
+\end{proof}
+
+Our induction target for a 2-tree on $r+2$ vertices is
+\begin{equation}\label{need}
+ e(G)\ge A(r),\quad A(0)=1,\quad A(1)=3,\quad
+ A(r)=1+2\tau(r-1)\quad(r\ge2).
+\end{equation}
+The function $A$ is nondecreasing. At $r=t_j$ for $j\ge2$ it asks
+for two units less than the book excess. This slack lets us apply the
+induction hypothesis after a deletion that reaches a triangular offset.
+In an arbitrary remaining position we may partition into disjoint blocks
+and add their bounds, using zero on unused vertices. Each bound is justified
+on the actual induced block. In particular no assumption that a general
+remainder is a 2-tree enters the induction.
+
+\section{The finite inputs}\label{finite}
+Call a vertex of degree two with adjacent neighbors a \emph{tip}. Tips
+with the same two neighbors are supported on the same edge.
+Define $Q$ by attaching $x,y$ to an edge $ab$, then four tips to $ax$
+and four to $ay$.
+
+\begin{lemma}\label{small}
+Every 2-tree of order at most 13 satisfies \eqref{need}. In addition,
+\begin{enumerate}
+\item a 2-tree of order 10 has excess at least 8 or is a book,
+\item a 2-tree of order 12 has excess at least 9, has at least seven
+tips on one edge, or is isomorphic to $Q$.
+\end{enumerate}
+\end{lemma}
+\begin{proof}[Proof by finite certificates]
+We describe the proof objects and the complete coverage check. The
+supplement contains the records in \texttt{cases/S2.json} through
+\texttt{S13.json} and their Lean counterparts in \texttt{formal/Slow39/Layer*.lean}.
+The following rules suffice to check a local lower bound.
+Zero is always valid. An edge gives one and a triangle gives three,
+by marking the whole clique each time. Disjoint blocks add.
+For a marking step fix a single nonempty $M$ for the whole step.
+Begin with $R=M$ containing all possible replies. If $xy$ is an edge
+of $R$, branch to $R\setminus\{x\}$ and $R\setminus\{y\}$.
+Every independent reply is contained in at least one child.
+At any branch where a lower bound $b$ on $e(U\setminus R)$ is available,
+every reply $I\subseteq R$ guarantees
+\[
+ |M|-|I|+e(U\setminus I)\ \ge\ |M|-|R|+b.
+\]
+Use the smaller guarantee at a split. Thus removing a vertex from the
+reply domain credits one unit without changing the mark. The nodes
+\texttt{z,e,t,p,h,b,r} denote zero, edge, triangle, partition, marking,
+branch and passage to the remainder, respectively.
+
+Label vertices from zero. Bit $20i+j$ for $i>j$ gives adjacency,
+with $0\le j<i<13$. Each row has a graph and a certified lower bound.
+Check \eqref{need} in that row and check the two extra alternatives at
+orders 10 and 12. For a bound below 8 at order 10 the stored graph is
+the book. Below 9 at order 12 the three stored graphs have respectively
+eight common tips, seven common tips, or the shape $Q$.
+These tests are on the actual adjacency bits.
+For a bound of 9 the row also suffices for every extension to order at
+most 13 by monotonicity. Otherwise every possible edge must have a
+transition to the next order, unless at the last order. Each transition
+adjoins one vertex on that edge and supplies a relabeling, with five bits
+per image, from the next representative to this extension. Check range,
+injectivity and equality of adjacency on every pair. This gives a bijection
+preserving marks, replies and deletions.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+Order & Rows & Rows continued & Extensions checked\\
+\midrule
+2&1&1&1\\3&1&1&3\\4&1&1&5\\5&2&2&14\\6&5&5&45\\7&12&12&132\\
+8&39&39&507\\9&136&123&1,845\\10&525&92&1,564\\11&613&24&456\\
+12&166&3&63\\13&20&0&0\\
+\midrule
+Total&1,521&303&4,635\\
+\bottomrule
+\end{tabular}
+\end{center}
+Starting with the single edge, follow any construction sequence through
+the rows, carrying the labels along. It either reaches a bound of 9
+or has a checked transition for its next edge. This proves coverage
+without requiring distinct rows to be nonisomorphic.
+The independent Python checker enumerates the nonempty independent
+replies at each marking node. It checks 26,117 reply occurrences for
+3,533 markings. The formal checks of the inference rules, transitions
+and conclusions are in \texttt{Cert}, \texttt{Reach}, \texttt{Short}
+and \texttt{Shapes}.
+\end{proof}
+
+\section{Reduction to two groups}
+We prove \eqref{need} by strong induction on the order, with
+Lemma~\ref{small} as the base. At order 13 in particular, the bound
+of 9 is a bound for the game itself. An optimal first mark realizes
+that guarantee using only positions of order at most 12 afterward,
+since every reply is nonempty.
+
+If $A(r)=A(r-1)$ discard the last vertex of a construction. Hence the
+only remaining steps have
+\[
+ u\ge5,\qquad r=t_u+1,\qquad n=t_u+3,\qquad A(r)=2u+1.
+\]
+Deleting any one vertex of a 2-tree leaves a connected graph. Indeed,
+if the last vertex is still present, at least one of its two neighbors
+survives, so induction applies. In a 2-tree of order at least four,
+the degree-two vertices are tips, are pairwise nonadjacent and number
+at least two. This holds at order four. Adding a vertex thereafter
+raises the degree of at most one old tip and yields a new tip
+nonadjacent to every surviving tip. Any tip can be deleted leaving a
+2-tree. If it is not last, it is nonadjacent to the last tip, so one
+can delete it earlier in the construction and restore the last tip.
+The assertion starts with a triangle. Consequently one may remove
+any subset of the original tips at order at least four, since those
+remaining retain their neighbors.
+
+If at least $u$ tips have the same support, mark $u$ of them together
+with both ends of the supporting edge. Coloring $i$ tips alone pays
+$u+2-i\ge2$ and leaves a 2-tree with offset
+$r-i\ge t_{u-1}+1$, worth at least $2u-1$ in excess.
+Coloring either end pays $u+1$ and leaves a connected graph worth at
+least $\tau(r)=u$ by Lemma~\ref{connected}. This proves the step.
+
+Suppose now that every edge supports at most $u-1$ tips. Delete all
+tips to obtain a 2-tree $H$. If $H$ were an edge all tips would have
+the same support. If it were a triangle we would have
+$r\le1+3(u-1)<t_u+1$. Choose two tips $v,w$ of $H$, necessarily
+nonadjacent. Each has at least one neighbor among the deleted tips,
+since otherwise it would itself have been deleted. The \emph{group}
+of $v$ consists of $v$ and these deleted neighbors, called its leaves.
+Writing $a,b$ for the neighbors of $v$ in $H$, every such leaf is
+supported on $va$ or $vb$. Hence each group has from 1 to $2u-2$
+leaves. The two groups are disjoint with no edges between them.
+Removing either or both groups leaves a 2-tree, since we may remove
+their leaves and then their centers. In the reverse direction each
+group attaches along one old edge, adding its center and then its leaves.
+
+Choose either group first and let $x,y$ be the two leaf counts in this order.
+Put
+\[
+ h=r-x-1,\qquad z=r-x-y-2\ge0,\qquad p=\lceil x/2\rceil.
+\]
+Splitting off the first star, or both stars, yields the bounds
+\begin{equation}\label{split}
+ \tau(x)+A(h),\qquad \tau(x)+\tau(y)+A(z).
+\end{equation}
+Alternatively choose a side of the first group with at least $p$ leaves,
+say $va$. Mark $v,a$ and a fixed set of $p$ leaves on this side.
+The following entries are lower bounds on the excess earned now plus
+the excess available afterward.
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Reply & Guarantee\\
+\midrule
+$i$ leaves, $1\le i\le p$ & $p+2-i+A(r-i)$\\
+$v$ alone & $p+1+A(h)$\\
+$a$ alone & $p+1+\max\{\tau(r),\tau(x)+\tau(h),\tau(x)+\tau(y)+\tau(z)\}$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The marked graph is a book, so the list is exhaustive.
+Deleting only leaves retains the 2-tree. If $v$ is colored, discard its
+remaining leaves for the bound. If $a$ is colored, use connectivity in
+the whole remainder, or split off one or both stars and use connectivity
+in the remaining base after deleting $a$. Indeed $a$ belongs even to
+the smallest base, since it is in $H$ and is neither $v$ nor $w$.
+All adjacency conditions on leaves are local to the induced block in
+use. Within it a surviving leaf keeps just the surviving endpoints of
+its support, and becomes isolated if both disappear. Cross edges between
+blocks can be ignored. Only the choice of the subsequent partition may
+depend on the reply.
+
+\section{Closing the induction}
+For $u\ge10$, if some $x\ge3$, put that group first.
+For $x<u$ we have $\tau(x)\ge2$ and $h=t_u-x\ge t_{u-1}+1$.
+For $x\ge u$ we have $\tau(x)\ge4$ and $h\ge t_{u-2}+1$ since
+$x\le2u-2$. Either way the first bound in \eqref{split} suffices.
+If both groups have at most two leaves, then $z\ge r-6\ge t_{u-1}+1$,
+and the second bound suffices.
+
+For $5\le u\le9$ the following loop gives the full arithmetic check.
+Let $P(x,y)$ be the minimum of the three guarantees in the table, using
+$i=p$ in the first row. This minimizes that row by monotonicity of $A$.
+Let $D(x,y)$ be the maximum of the two bounds in \eqref{split} and
+$P(x,y)$, with $u$ held fixed.
+\begin{quote}\ttfamily
+for $u=5,\ldots,9$ and $r=t_u+1$\\
+\hspace*{1em}for $x=1,\ldots,2u-2$\\
+\hspace*{2em}for $y=x,\ldots,\min(2u-2,r-2-x)$\\
+\hspace*{3em}if $\max(D(x,y),D(y,x))<2u+1$ record $(u,x,y)$
+\end{quote}
+There are respectively 34, 55, 78, 105 and 136 pairs. The only
+recorded pairs occur at $u=5$, namely
+\[
+ (1,5),\quad(2,2),\quad(2,5),\quad(5,5).
+\]
+The supplement gives the loop in \texttt{steps.py}. The Lean lemma
+\texttt{smallPairs} checks sufficiency allowing a superset of exceptions.
+
+It remains to obtain excess 11 at order 18. Split off a group with five
+leaves when available, and otherwise both two-leaf groups. In each case
+the stars give 2 and leave a 12-vertex 2-tree $C$. If $e(C)\ge9$ we are
+done. If $C$ has seven tips on one edge, each group restored to $C$
+can affect at most one of them, since the tips are independent and
+the attachment uses one edge. At least five survive, a case treated above.
+
+Thus by Lemma~\ref{small} we need only consider $C\cong Q$.
+Restore one group to $C$, with $d=5$ leaves in the first case or $d=2$
+in the second. In $Q$ the vertices $x$ and $y$ of Section~\ref{finite},
+each with its four tips, form disjoint arms with no edges between them.
+The attachment edge misses at least one arm. Split off that arm to earn
+2. Its removal leaves a seven-vertex book with the restored group still
+attached along an edge. For $d=5$ this is a 13-vertex 2-tree and earns
+at least 9. For $d=2$ it has order 10 and cannot be a book, since the
+new center has degree four and is not universal, while every vertex
+of a book is universal or has degree two. It earns at least 8, and the
+other two-leaf group contributes one more. This proves \eqref{need}
+in every case. For a nontriangular $r$ we have $r\ge2$ and
+$\tau(r-1)=\tau(r)$. Adding $r+2$ to \eqref{need} and applying the
+book formula proves Theorem~\ref{main}.\hfill$\square$
+
+\section*{Verification and authorship}
+The accompanying Lean 4 project checks the game specification and
+uniqueness in \texttt{Slow39.Spec}. Its statements \texttt{Slow39.all\_orders},
+\texttt{Slow39.minimum} and \texttt{Slow39.task39} give the induction bound,
+attainment and the theorem in the original variable $n$.
+The finite terms are checked in the kernel. The proof does not assume
+the correctness of a generator or of a table of exact game values.
+The supplement includes reproduction instructions and dependency revisions.
+
+Bowen Zuo provided the ideas, decisions and methods and coordinated
+the research. Xiaojuan Luo oversaw the research direction.
+AI assisted with writing code and related tasks.
+
+\begin{thebibliography}{9}
+\bibitem{I} D. Ireland, \emph{Slow coloring of $k$-trees and of claw-free
+graphs}, \href{https://hexagonmath.org/pdf/2612.07336v1}{Hexagon 2612.07336v1}
+(2026), especially Theorem 1.4 and Question 7.2.
+\bibitem{MPW} T. Mahoney, G. J. Puleo and D. B. West,
+\emph{Online Paintability: The Slow-Coloring Game},
+\href{https://arxiv.org/abs/1507.06513v2}{arXiv:1507.06513v2} (2017).
+Numbering refers to this version.
+\end{thebibliography}
+\end{document}
