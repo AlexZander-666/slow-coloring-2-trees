@@ -1,0 +1,184 @@
+OK 1521 representatives {'all one-step extensions': 4635, 'marks': 3533, 'legal replies': 26117, 'multiple replies': 11586, 'closed at nine': 1218, 'book10': 1, 'seven': 2, 'twin': 1}
+correctly refused missing edge missing old edge
+correctly refused wrong permutation not a permutation
+correctly refused excessive credit target not achieved
+correctly refused wrong response invalid response edge
+Fresh directory omitted from portable log.
+Python 3.12.3
+13.3.0
+modules 37 representatives 1521 links 4635
+2 1 histogram agrees, min-group sizes 0
+3 1 histogram agrees, min-group sizes 1
+4 1 histogram agrees, min-group sizes 2
+5 2 histogram agrees, min-group sizes 1
+6 5 histogram agrees, min-group sizes 1 2 4
+7 12 histogram agrees, min-group sizes 5
+8 39 histogram agrees, min-group sizes 2 3 4
+9 136 histogram agrees, min-group sizes 1 2 2 2 3 3 3 4 4 5 7
+10 529 histogram agrees, min-group sizes 8
+11 2171 histogram agrees, min-group sizes 9
+12 9368 histogram agrees, min-group sizes 4 7 8
+total 12265
+u 4 pairs 17 first passing branch {'both': 1, 'gap': 7, 'star': 6, 'edge': 3} exceptions [(1, 2), (1, 4), (2, 2), (2, 4), (2, 5), (4, 4), (4, 5)]
+u 5 pairs 34 first passing branch {'both': 2, 'star': 15, 'gap': 4, 'edge': 13} exceptions [(1, 5), (2, 2), (2, 5), (5, 5)]
+u 6 pairs 55 first passing branch {'both': 5, 'star': 30, 'edge': 20} exceptions []
+u 7 pairs 78 first passing branch {'both': 7, 'star': 54, 'edge': 17} exceptions []
+u 8 pairs 105 first passing branch {'both': 8, 'star': 87, 'edge': 10} exceptions []
+u 9 pairs 136 first passing branch {'both': 6, 'star': 123, 'edge': 7} exceptions []
+threshold controls OK
+order 10,11: only the book realizes minimum excess 7
+order 12 minimum, largest ear group 7 special (a,b,x,y) False
+order 12 minimum, largest ear group 4 special (a,b,x,y) (0, 1, 2, 3)
+order 12 minimum, largest ear group 8 special (a,b,x,y) False
+eight-vertex remainder 3 2 2 15
+eight-vertex remainder 3 3 1 15
+eight-vertex remainder 2 3 2 15
+negative control for changing one support: (2,4,1) = 14
+OK 1521 representatives {'all one-step extensions': 4635, 'marks': 3533, 'legal replies': 26117, 'multiple replies': 11586, 'closed at nine': 1218, 'book10': 1, 'seven': 2, 'twin': 1}
+correctly refused missing edge missing old edge
+correctly refused wrong permutation not a permutation
+correctly refused excessive credit target not achieved
+correctly refused wrong response invalid response edge
+PASS. Primary table, second solver, game controls, all witnesses and all Lean certificate sources agree.
+Fresh directory omitted from portable log.
+Git pins OK: 9 using prebuilt dependencies.
+2026-12-27T09:34:49.427185+00:00 build 1 / 64 Slow39.Rules
+2026-12-27T09:34:50.301955+00:00 build 2 / 64 Slow39.Game
+2026-12-27T09:34:51.275278+00:00 build 3 / 64 Slow39.Arithmetic
+2026-12-27T09:34:52.961160+00:00 build 4 / 64 Slow39.Cases
+2026-12-27T09:34:54.118377+00:00 build 5 / 64 Slow39.Join
+2026-12-27T09:34:55.880055+00:00 build 6 / 64 Slow39.Connected
+2026-12-27T09:34:57.320263+00:00 build 7 / 64 Slow39.Tips
+2026-12-27T09:34:58.418748+00:00 build 8 / 64 Slow39.Canopy
+2026-12-27T09:34:59.529284+00:00 build 9 / 64 Slow39.Prune
+2026-12-27T09:35:00.989160+00:00 build 10 / 64 Slow39.Arms
+2026-12-27T09:35:02.262008+00:00 build 11 / 64 Slow39.Branches
+2026-12-27T09:35:03.721533+00:00 build 12 / 64 Slow39.Label
+2026-12-27T09:35:04.824233+00:00 build 13 / 64 Slow39.Masks
+2026-12-27T09:35:05.768860+00:00 build 14 / 64 Slow39.Cert
+2026-12-27T09:35:07.038322+00:00 build 15 / 64 Slow39.Perm
+2026-12-27T09:35:07.913372+00:00 build 16 / 64 Slow39.Reach
+2026-12-27T09:35:08.955116+00:00 build 17 / 64 Slow39.Layer13_00
+2026-12-27T09:35:11.223444+00:00 build 18 / 64 Slow39.Layer12_00
+2026-12-27T09:35:16.227407+00:00 build 19 / 64 Slow39.Layer12_01
+2026-12-27T09:35:19.969480+00:00 build 20 / 64 Slow39.Layer12_02
+2026-12-27T09:35:23.483432+00:00 build 21 / 64 Slow39.Layer12_03
+2026-12-27T09:35:24.273138+00:00 build 22 / 64 Slow39.Layer11_00
+2026-12-27T09:35:32.217010+00:00 build 23 / 64 Slow39.Layer11_01
+2026-12-27T09:35:37.359854+00:00 build 24 / 64 Slow39.Layer11_02
+2026-12-27T09:35:41.225477+00:00 build 25 / 64 Slow39.Layer11_03
+2026-12-27T09:35:44.587350+00:00 build 26 / 64 Slow39.Layer11_04
+2026-12-27T09:35:47.840224+00:00 build 27 / 64 Slow39.Layer11_05
+2026-12-27T09:35:50.680041+00:00 build 28 / 64 Slow39.Layer11_06
+2026-12-27T09:35:53.807090+00:00 build 29 / 64 Slow39.Layer11_07
+2026-12-27T09:35:56.939101+00:00 build 30 / 64 Slow39.Layer11_08
+2026-12-27T09:36:00.206177+00:00 build 31 / 64 Slow39.Layer11_09
+2026-12-27T09:36:03.353197+00:00 build 32 / 64 Slow39.Layer11_10
+2026-12-27T09:36:06.233833+00:00 build 33 / 64 Slow39.Layer11_11
+2026-12-27T09:36:07.488701+00:00 build 34 / 64 Slow39.Layer10_00
+2026-12-27T09:36:20.371335+00:00 build 35 / 64 Slow39.Layer10_01
+2026-12-27T09:36:26.965932+00:00 build 36 / 64 Slow39.Layer10_02
+2026-12-27T09:36:33.568694+00:00 build 37 / 64 Slow39.Layer10_03
+2026-12-27T09:36:38.469688+00:00 build 38 / 64 Slow39.Layer10_04
+2026-12-27T09:36:42.122970+00:00 build 39 / 64 Slow39.Layer10_05
+2026-12-27T09:36:46.578081+00:00 build 40 / 64 Slow39.Layer10_06
+2026-12-27T09:36:49.988853+00:00 build 41 / 64 Slow39.Layer10_07
+2026-12-27T09:36:53.222549+00:00 build 42 / 64 Slow39.Layer10_08
+2026-12-27T09:36:56.339358+00:00 build 43 / 64 Slow39.Layer10_09
+2026-12-27T09:36:58.241029+00:00 build 44 / 64 Slow39.Layer09_00
+2026-12-27T09:37:10.529738+00:00 build 45 / 64 Slow39.Layer09_01
+2026-12-27T09:37:22.301397+00:00 build 46 / 64 Slow39.Layer09_02
+2026-12-27T09:37:27.266871+00:00 build 47 / 64 Slow39.Layer08_00
+2026-12-27T09:37:34.551848+00:00 build 48 / 64 Slow39.Layer07_00
+2026-12-27T09:37:36.784220+00:00 build 49 / 64 Slow39.Layer06_00
+2026-12-27T09:37:37.931001+00:00 build 50 / 64 Slow39.Layer05_00
+2026-12-27T09:37:38.830406+00:00 build 51 / 64 Slow39.Layer04_00
+2026-12-27T09:37:39.627220+00:00 build 52 / 64 Slow39.Layer03_00
+2026-12-27T09:37:40.527394+00:00 build 53 / 64 Slow39.Layer02_00
+2026-12-27T09:37:41.340811+00:00 build 54 / 64 Slow39.Short
+2026-12-27T09:37:42.154381+00:00 build 55 / 64 Slow39.Attach
+2026-12-27T09:37:43.503207+00:00 build 56 / 64 Slow39.Shapes
+2026-12-27T09:37:45.059666+00:00 build 57 / 64 Slow39.Finish
+2026-12-27T09:37:46.151713+00:00 build 58 / 64 Slow39.Attain
+2026-12-27T09:37:47.236085+00:00 build 59 / 64 Slow39.Spec
+2026-12-27T09:37:48.389706+00:00 build 60 / 64 Task39
+2026-12-27T09:37:49.223700+00:00 build 61 / 64 Slow39.Check
+2026-12-27T09:37:50.137875+00:00 build 62 / 64 Slow39.CertTest
+2026-12-27T09:37:50.983054+00:00 build 63 / 64 Slow39.ShapeTest
+2026-12-27T09:37:51.854634+00:00 build 64 / 64 Audit39
+1840 kernel axiom records with full type, sha256 b85b1d8edb11d1f3f0e735996bddd6bb658bd43ad5c68692664bac1f6781a0e4
+{(): 28, ('propext', 'Quot.sound'): 9, ('propext', 'Classical.choice', 'Quot.sound'): 1784, ('propext',): 19}
+correctly refused foreign unexpected axiom Slow39.tri_succ ['propext', 'sorryAx']
+correctly refused truncated missing, repeated, out of order or incomplete axiom entry
+correctly refused omitted missing, repeated, out of order or incomplete axiom entry
+correctly refused repeated missing, repeated, out of order or incomplete axiom entry
+correctly refused wrong-label missing, repeated, out of order or incomplete axiom entry
+correctly refused wrong-main-type type or output differs from the reference
+correctly refused wrong-helper-type type or output differs from the reference
+correctly refused wrong-definition type or output differs from the reference
+OK multiline control and 8 adversarial audit inputs
+2026-12-27T09:37:56.128716+00:00 replay 1 / 64 Slow39.Rules
+2026-12-27T09:37:58.305321+00:00 replay 2 / 64 Slow39.Game
+2026-12-27T09:38:00.495850+00:00 replay 3 / 64 Slow39.Arithmetic
+2026-12-27T09:38:03.372000+00:00 replay 4 / 64 Slow39.Cases
+2026-12-27T09:38:05.564270+00:00 replay 5 / 64 Slow39.Join
+2026-12-27T09:38:07.808081+00:00 replay 6 / 64 Slow39.Connected
+2026-12-27T09:38:10.066117+00:00 replay 7 / 64 Slow39.Tips
+2026-12-27T09:38:12.187279+00:00 replay 8 / 64 Slow39.Canopy
+2026-12-27T09:38:14.186643+00:00 replay 9 / 64 Slow39.Prune
+2026-12-27T09:38:16.296440+00:00 replay 10 / 64 Slow39.Arms
+2026-12-27T09:38:18.363491+00:00 replay 11 / 64 Slow39.Branches
+2026-12-27T09:38:20.561982+00:00 replay 12 / 64 Slow39.Label
+2026-12-27T09:38:22.614873+00:00 replay 13 / 64 Slow39.Masks
+2026-12-27T09:38:24.660406+00:00 replay 14 / 64 Slow39.Cert
+2026-12-27T09:38:26.734569+00:00 replay 15 / 64 Slow39.Perm
+2026-12-27T09:38:28.755227+00:00 replay 16 / 64 Slow39.Reach
+2026-12-27T09:38:30.943871+00:00 replay 17 / 64 Slow39.Layer13_00
+2026-12-27T09:38:33.492247+00:00 replay 18 / 64 Slow39.Layer12_00
+2026-12-27T09:38:36.731677+00:00 replay 19 / 64 Slow39.Layer12_01
+2026-12-27T09:38:39.428440+00:00 replay 20 / 64 Slow39.Layer12_02
+2026-12-27T09:38:42.047463+00:00 replay 21 / 64 Slow39.Layer12_03
+2026-12-27T09:38:44.068046+00:00 replay 22 / 64 Slow39.Layer11_00
+2026-12-27T09:38:49.203096+00:00 replay 23 / 64 Slow39.Layer11_01
+2026-12-27T09:38:52.930004+00:00 replay 24 / 64 Slow39.Layer11_02
+2026-12-27T09:38:55.888267+00:00 replay 25 / 64 Slow39.Layer11_03
+2026-12-27T09:38:58.409186+00:00 replay 26 / 64 Slow39.Layer11_04
+2026-12-27T09:39:00.775322+00:00 replay 27 / 64 Slow39.Layer11_05
+2026-12-27T09:39:03.092573+00:00 replay 28 / 64 Slow39.Layer11_06
+2026-12-27T09:39:05.709161+00:00 replay 29 / 64 Slow39.Layer11_07
+2026-12-27T09:39:08.205486+00:00 replay 30 / 64 Slow39.Layer11_08
+2026-12-27T09:39:10.743123+00:00 replay 31 / 64 Slow39.Layer11_09
+2026-12-27T09:39:13.222874+00:00 replay 32 / 64 Slow39.Layer11_10
+2026-12-27T09:39:15.652175+00:00 replay 33 / 64 Slow39.Layer11_11
+2026-12-27T09:39:17.786919+00:00 replay 34 / 64 Slow39.Layer10_00
+2026-12-27T09:39:24.870474+00:00 replay 35 / 64 Slow39.Layer10_01
+2026-12-27T09:39:28.883680+00:00 replay 36 / 64 Slow39.Layer10_02
+2026-12-27T09:39:33.044344+00:00 replay 37 / 64 Slow39.Layer10_03
+2026-12-27T09:39:36.180785+00:00 replay 38 / 64 Slow39.Layer10_04
+2026-12-27T09:39:38.965208+00:00 replay 39 / 64 Slow39.Layer10_05
+2026-12-27T09:39:42.003640+00:00 replay 40 / 64 Slow39.Layer10_06
+2026-12-27T09:39:44.606152+00:00 replay 41 / 64 Slow39.Layer10_07
+2026-12-27T09:39:47.327592+00:00 replay 42 / 64 Slow39.Layer10_08
+2026-12-27T09:39:49.613423+00:00 replay 43 / 64 Slow39.Layer10_09
+2026-12-27T09:39:51.935160+00:00 replay 44 / 64 Slow39.Layer09_00
+2026-12-27T09:39:58.698823+00:00 replay 45 / 64 Slow39.Layer09_01
+2026-12-27T09:40:05.029545+00:00 replay 46 / 64 Slow39.Layer09_02
+2026-12-27T09:40:08.458682+00:00 replay 47 / 64 Slow39.Layer08_00
+2026-12-27T09:40:12.798157+00:00 replay 48 / 64 Slow39.Layer07_00
+2026-12-27T09:40:15.310178+00:00 replay 49 / 64 Slow39.Layer06_00
+2026-12-27T09:40:17.535721+00:00 replay 50 / 64 Slow39.Layer05_00
+2026-12-27T09:40:19.634778+00:00 replay 51 / 64 Slow39.Layer04_00
+2026-12-27T09:40:21.776219+00:00 replay 52 / 64 Slow39.Layer03_00
+2026-12-27T09:40:23.842950+00:00 replay 53 / 64 Slow39.Layer02_00
+2026-12-27T09:40:25.989700+00:00 replay 54 / 64 Slow39.Short
+2026-12-27T09:40:28.061089+00:00 replay 55 / 64 Slow39.Attach
+2026-12-27T09:40:30.152388+00:00 replay 56 / 64 Slow39.Shapes
+2026-12-27T09:40:32.359903+00:00 replay 57 / 64 Slow39.Finish
+2026-12-27T09:40:34.631870+00:00 replay 58 / 64 Slow39.Attain
+2026-12-27T09:40:36.812029+00:00 replay 59 / 64 Slow39.Spec
+2026-12-27T09:40:38.904117+00:00 replay 60 / 64 Task39
+2026-12-27T09:40:40.958790+00:00 replay 61 / 64 Slow39.Check
+2026-12-27T09:40:43.046633+00:00 replay 62 / 64 Slow39.CertTest
+2026-12-27T09:40:45.105858+00:00 replay 63 / 64 Slow39.ShapeTest
+2026-12-27T09:40:47.162988+00:00 replay 64 / 64 Audit39
+{"start": "2026-12-27T09:34:49.265679+00:00", "end": "2026-12-27T09:40:49.202327+00:00", "status": "PASS", "modules": 64, "records": 1840, "operations": 129, "phases": {"build": {"user": 139.296, "system": 46.794, "elapsed": 186.368}, "replay": {"user": 71.299, "system": 101.137, "elapsed": 173.018}}, "maxrss": 2103944}

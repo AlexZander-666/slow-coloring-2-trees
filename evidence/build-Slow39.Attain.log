@@ -1,0 +1,3 @@
+'Slow39.star_is_book' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.task39' depends on axioms: [propext, Classical.choice, Quot.sound]

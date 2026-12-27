@@ -1,0 +1,3 @@
+'Slow39.Local.verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.Local.low_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.Local.Labelled.add' depends on axioms: [propext, Classical.choice, Quot.sound]

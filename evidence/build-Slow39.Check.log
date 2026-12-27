@@ -1,0 +1,15 @@
+Slow39.Question.{u} : Prop
+def Slow39.Question.{u} : Prop :=
+∀ {W : Type u} [inst : DecidableEq W] (F : SimpleGraph W) (X : Finset W) (r : ℕ),
+  #X = r + 2 → Two F X → (∀ (j : ℕ), r ≠ tri j) → bound r ≤ score F X
+def Slow39.Baseline.{u} : Prop :=
+∀ {W : Type u} [inst : DecidableEq W] (F : SimpleGraph W) (X : Finset W) (r : ℕ),
+  #X = r + 2 → Book F X → Two F X ∧ score F X = bound r
+'Slow39.star_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.allPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.path_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.off_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.trianglePigeonhole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slow39.peelBound' depends on axioms: [propext, Classical.choice, Quot.sound]
